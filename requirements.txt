@@ -1,0 +1,6 @@
+numpy
+open3d
+dash
+plotly
+pytest
+# pyzed is not on this list: install it with the ZED SDK (see README)
